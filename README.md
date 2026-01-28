@@ -1,11 +1,6 @@
 # Second Brain  
-# *Local RAG Agent* <mark>by Henry Daum</mark>
+# *Local RAG Agent*
 
-**If you find any errors, please let me know.**
-
-[Second Brain Official Website](https://www.henrydaum.site/)
-
-[The New and Updated Version (6x faster!)](https://github.com/henrydaum/2nd-Brain)
 
 ---
 
